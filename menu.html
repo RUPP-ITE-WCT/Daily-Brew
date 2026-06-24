@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>The Daily Grind Cafe - Menu & Pricing</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<style>
+body {font-family: "Segoe UI", Arial, sans-serif;}
+h1, h2, h3, h4, h5, h6 { 
+  font-family: "Playfair Display", Georgia, serif; 
+  letter-spacing: 2px; 
+}
+</style>
+</head>
+<body style="padding-top: 60px;">
+  
+<div class="w3-top">
+  <div class="w3-bar w3-white w3-padding w3-card" style="letter-spacing:3px;">
+    <a href="index.html" class="w3-bar-item w3-button"><b>☕ The Daily Coffee Brew</b></a>
+    
+    <div class="w3-right w3-hide-small">
+      <a href="about.html" class="w3-bar-item w3-button w3-hover-amber">About</a>
+      <a href="menu.html" class="w3-bar-item w3-button w3-amber">Menu & Services</a>
+      <a href="contact.html" class="w3-bar-item w3-button w3-hover-amber">Contact</a>
+    </div>
+    
+    <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="toggleMobileMenu()">☰</a>
+  </div>
+
+  <div id="mobileMenu" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-card">
+    <a href="about.html" class="w3-bar-item w3-button w3-padding-large w3-hover-amber">About</a>
+    <a href="pricing.html" class="w3-bar-item w3-button w3-padding-large w3-amber">Services & Pricing</a>
+    <a href="contact.html" class="w3-bar-item w3-button w3-padding-large w3-hover-amber">Contact</a>
+  </div>
+</div>
+
+<div class="w3-content" style="max-width:1100px; padding: 40px 16px;">
+
+  <div class="w3-row w3-padding-32" id="menu-items">
+    <h1 class="w3-center w3-border-bottom w3-border-light-grey w3-padding-16">Our Cafe Menu</h1>
+    <p class="w3-center w3-large w3-text-grey">Crafted locally to power your brainstorming sessions.</p>
+    
+    <div class="w3-col l6 w3-padding-large">
+      <h3 class="w3-text-amber"><b>Renowned Beverages</b></h3>
+      <hr>
+      
+      <h4>Iced Latte</h4>
+      <p class="w3-text-grey">Double shot of local highland espresso over cold milk and fresh ice. $3.00</p><br>
+    
+      <h4>Mocha</h4>
+      <p class="w3-text-grey">Espresso-based coffee flavored with chocolate and steamed milk. $3.00</p><br>
+    
+      <h4>Strawberry Matcha</h4>
+      <p class="w3-text-grey">Refreshing drink with layered strawberry puree topped with freshly Japanese whisked matcha. $3.50</p><br>
+    </div>
+    
+    <div class="w3-col l6 w3-padding-large">
+      <h3 class="w3-text-amber"><b>Brain Food</b></h3>
+      <hr>
+      
+      <h4>Butter Croissant</h4>
+      <p class="w3-text-grey">Flaky French pastry served warm with organic honey butter. $1.75</p><br>
+    
+      <h4>Study Sandwich</h4>
+      <p class="w3-text-grey">Toasted whole wheat layers packed with grilled chicken breast, fresh avocado, and crisp greens. $3.00</p><br>
+    
+      <h4>Dubai Chocolate</h4>
+      <p class="w3-text-grey">Rich, milk chocolate filled with pistachio-tahini cream and kadayif. $5.00</p><br>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="w3-padding-32" id="workspace-pricing">
+    <h1 class="w3-center w3-border-bottom w3-border-light-grey w3-padding-16">Co-Working Access Plans</h1>
+    <p class="w3-center w3-large w3-text-grey">Every pass unlocks high-speed Wi-Fi and plenty of desk power sockets.</p>
+    
+    <div class="w3-row-padding" style="margin:24px -16px">
+    <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-center w3-hover-shadow">
+        <li class="w3-black w3-xlarge w3-padding-32">Solo Learner</li>
+        <li class="w3-padding-16">Open Cafe Seating</li>
+        <li class="w3-padding-16"><b>1 Free Drink</b> / day</li>
+        <li class="w3-padding-16"><h2>$4.00</h2><span class="w3-opacity">per day</span></li>
+        <li class="w3-light-grey w3-padding-24"><a href="contact.html" class="w3-button w3-amber">Select Plan</a></li>
+      </ul>
+    </div>
+      
+      <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-center w3-hover-shadow w3-amber">
+        <li class="w3-dark-grey w3-xlarge w3-padding-32">Study Squad</li>
+        <li class="w3-padding-16">Quiet Zone Access</li>
+        <li class="w3-padding-16"><b>Unlimited</b> Refills</li>
+        <li class="w3-padding-16"><h2>$10.00</h2><span class="w3-opacity">per day</span></li>
+        <li class="w3-light-grey w3-padding-24"><a href="contact.html" class="w3-button w3-black">Select Plan</a></li>
+      </ul>
+    </div>
+      
+     <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-center w3-hover-shadow">
+        <li class="w3-black w3-xlarge w3-padding-32">Group Hideout</li>
+        <li class="w3-padding-16">Private Meeting Room</li>
+        <li class="w3-padding-16"><b>Pastry Platter</b></li>
+        <li class="w3-padding-16"><h2>$25.00</h2><span class="w3-opacity">per day</span></li>
+        <li class="w3-light-grey w3-padding-24"><a href="contact.html" class="w3-button w3-amber">Select Plan</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<footer class="w3-center w3-light-grey w3-padding-32 w3-margin-top">
+  <p class="w3-medium">© 2026 The Daily Grind Cafe. All rights reserved.</p>
+  <p class="w3-small">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-amber">w3.css</a></p>
+</footer>
+
+<script>
+function toggleMobileMenu() {
+  var menu = document.getElementById("mobileMenu");
+  if (menu.className.indexOf("w3-show") == -1) {
+    menu.className += " w3-show";
+  } else { 
+    menu.className = menu.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</body>
+</html>
