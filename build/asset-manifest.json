@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.95caff42.css",
-    "main.js": "/static/js/main.47e25fa1.js",
-    "index.html": "/index.html",
-    "main.95caff42.css.map": "/static/css/main.95caff42.css.map",
-    "main.47e25fa1.js.map": "/static/js/main.47e25fa1.js.map"
+    "main.css": "/Daily-Brew/static/css/main.95caff42.css",
+    "main.js": "/Daily-Brew/static/js/main.8bab45ab.js",
+    "index.html": "/Daily-Brew/index.html",
+    "main.95caff42.css.map": "/Daily-Brew/static/css/main.95caff42.css.map",
+    "main.8bab45ab.js.map": "/Daily-Brew/static/js/main.8bab45ab.js.map"
   },
   "entrypoints": [
     "static/css/main.95caff42.css",
-    "static/js/main.47e25fa1.js"
+    "static/js/main.8bab45ab.js"
   ]
 }

@@ -2,6 +2,7 @@
   "name": "firebase-react-auth",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://rupp-ite-wct.github.io/Daily-Brew/",
   "dependencies": {
     "firebase": "^10.8.0",
     "react": "^18.2.0",
